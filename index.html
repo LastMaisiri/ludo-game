@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+  <title>Mini Ludo</title>
+  <style>
+    body
+    {
+       
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      color: blue;
+      background: linear-gradient(to right, #5680a5, #e6e6fa, #f0e68c, #ffb6c1);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+        background-color: #4CAF50;
+        color: white;
+    }
+    button:hover {
+      background-color: #3472b9;
+    }
+    .board {
+
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .cell {
+      width: 50px;
+      height: 50px;
+      border: 2px solid black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .token {
+      width: 30px;
+      height: 30px;
+      background: red;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Mini Ludo Game</h2>
+
+  <div class="board" id="board"></div>
+
+  <button id="rollBtn">Roll Dice</button>
+  <p id="diceResult"></p>
+
+  <script src="/main-js/script.js"></script>
+    
+</body>
+</html>
